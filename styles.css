@@ -1,0 +1,143 @@
+:root {
+    --Green500: hsl(158, 53%, 27%);
+    --Green700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 14px;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--Cream);
+    padding: 1em;
+    font-family: Montserrat, sans-serif;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-image {
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.product-image img {
+    max-width: 100%;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+
+.product-details {
+    background-color: var(--White);
+    padding: 3em 2.5em;
+}
+
+.product-brand {
+    letter-spacing: 5px;
+    font-weight: 500;
+    color: var(--Grey);
+    font-size: 1rem;
+    margin-bottom: 2em;
+    
+}
+
+h1, h2 {
+    font-family: Fraunces, serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 30px;
+
+}
+
+.product-description {
+    font-weight: 500;
+    color: var(--Grey);
+    font-size: 1rem;
+    letter-spacing: 2px;
+    margin: 2em 0;
+
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.current-price {
+    color: var(--Green500);
+}
+
+.old-price {
+    color: var(--Grey);
+    text-decoration: line-through;
+    font-weight: 500;
+}
+
+button {
+    width: 100%;
+    margin-top: 2em;
+    color: var(--White);
+    border: none;
+    background-color: var(--Green500);
+    padding: 1.2em;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+@media (min-width:768px) {
+    body {
+        display: flex;
+
+        align-items: center;
+    }
+
+    main {
+        margin: auto;
+        width: 100%;
+        max-width: 600px;
+        flex-direction: row;
+    }
+
+    .product-image img {
+        display: none;
+    }
+       
+.product-details {
+    width: 50%;
+    background-color: var(--White);
+    padding: 2.5em;
+}
+
+.product-image {
+    width: 50%;
+    background: url(./images/image-product-desktop.jpg);
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-size: cover;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 0;
+    
+}
+}
